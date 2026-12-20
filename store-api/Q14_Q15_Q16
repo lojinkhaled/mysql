@@ -1,0 +1,23 @@
+--------------Question 14--------------
+
+CREATE USER 'store_manager'@'localhost' IDENTIFIED BY '123456';
+
+GRANT SELECT, INSERT, UPDATE
+ON store.*
+TO 'store_manager'@'localhost';
+
+
+--------------Question 15--------------
+
+
+
+REVOKE UPDATE
+ON store.*
+FROM 'store_manager'@'localhost';
+--------------Question 16--------------
+
+
+
+GRANT DELETE
+ON store.Sales
+TO 'store_manager'@'localhost';
